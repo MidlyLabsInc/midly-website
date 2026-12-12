@@ -7,6 +7,16 @@
   ],
   "redirects": [
     {
+      "source": "/vs-attorney",
+      "destination": "/attorneys",
+      "permanent": true
+    },
+    {
+      "source": "/vs-attorney.html",
+      "destination": "/attorneys",
+      "permanent": true
+    },
+    {
       "source": "/investor",
       "destination": "/",
       "permanent": true
@@ -277,10 +287,6 @@
     {
       "source": "/legal",
       "destination": "/legal.html"
-    },
-    {
-      "source": "/vs-attorney",
-      "destination": "/vs-attorney.html"
     },
     {
       "source": "/red-flags",
