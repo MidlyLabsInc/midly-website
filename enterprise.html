@@ -6,12 +6,12 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contract review software for teams past ten seats. One flat price for up to fifty, with SSO, a data processing agreement and an uptime SLA.">
+<meta name="description" content="Contract review software for teams past ten seats. One flat price for up to fifty, with workspace roles, a signing audit trail and a dedicated Slack channel.">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Midly.ai">
 <meta property="og:title" content="Midly for Enterprise: for teams past ten seats">
-<meta property="og:description" content="Enterprise contract management built for deal teams. SSO, advanced permissions, custom workflows, and dedicated support.">
+<meta property="og:description" content="Enterprise contract management built for deal teams. Workspace roles, custom templates and guardrails, and dedicated support.">
 <meta property="og:image" content="https://www.midly.ai/brand/midly-ai-logo-kit/logomark-dark-1024x1024.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@midlyai">
 <meta name="twitter:title" content="Midly for Enterprise: for teams past ten seats">
-<meta name="twitter:description" content="Enterprise contract management built for deal teams. SSO, advanced permissions, custom workflows, and dedicated support.">
+<meta name="twitter:description" content="Enterprise contract management built for deal teams. Workspace roles, custom templates and guardrails, and dedicated support.">
 <meta name="twitter:image" content="https://www.midly.ai/brand/midly-ai-logo-kit/logomark-dark-1024x1024.png">
 <!-- Canonical -->
 <link rel="canonical" href="https://www.midly.ai/enterprise">
@@ -335,7 +335,7 @@
   /* ── FEATURES GRID ── */
   .ent-features-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1px;
     background: var(--border);
     border: 1px solid var(--border);
@@ -383,8 +383,14 @@
     font-weight: 300;
   }
 
+  /* Five cards: the last spans two columns so the grid has no empty cell. */
+  .ent-feature-card:last-child { grid-column: span 2; }
+
   @media (max-width: 900px) {
     .ent-features-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 768px) {
+    .ent-feature-card:last-child { grid-column: auto; }
   }
   @media (max-width: 500px) {
     .ent-features-grid { grid-template-columns: 1fr; }
@@ -1099,8 +1105,6 @@
 <div class="ent-trust-bar">
   <div class="ent-trust-inner">
     <div class="ent-trust-item">SOC 2 readiness in progress · SOC 2 Type II and ISO 27001 certified infrastructure</div>
-    <div class="ent-trust-item">GDPR compliant</div>
-    <div class="ent-trust-item">DPA available on request</div>
     <div class="ent-trust-item">Georgia-law governed contracts</div>
   </div>
 </div>
@@ -1117,8 +1121,8 @@
         <div class="ent-feature-icon">
           <svg viewBox="0 0 18 18"><rect x="2" y="2" width="14" height="14" rx="3"/><path d="M6 9l2 2 4-4"/></svg>
         </div>
-        <div class="ent-feature-title">SSO &amp; Advanced Security</div>
-        <div class="ent-feature-desc">SAML SSO, role-based access, and audit logs. Your IT team will actually be happy.</div>
+        <div class="ent-feature-title">Security &amp; Access</div>
+        <div class="ent-feature-desc">Workspace roles for who can edit, approve and sign, and a full audit trail on every document signed in Midly. SAML single sign-on is on our roadmap; ask us about timing.</div>
       </div>
       <div class="ent-feature-card">
         <div class="ent-feature-icon">
@@ -1143,31 +1147,10 @@
       </div>
       <div class="ent-feature-card">
         <div class="ent-feature-icon">
-          <svg viewBox="0 0 18 18"><path d="M3 6h12M3 12h12M7 3v12M11 3v12"/></svg>
-        </div>
-        <div class="ent-feature-title">API Access</div>
-        <div class="ent-feature-desc">Connect Midly to your CRM, ERP, or internal tools. REST API with full documentation.</div>
-      </div>
-      <div class="ent-feature-card">
-        <div class="ent-feature-icon">
-          <svg viewBox="0 0 18 18"><path d="M9 2L2 7v9h14V7L9 2z"/><path d="M6 16v-5h6v5"/></svg>
-        </div>
-        <div class="ent-feature-title">SLA Guarantees</div>
-        <div class="ent-feature-desc">99.9% uptime SLA. Incident response within 4 hours. We put it in writing: obviously.</div>
-      </div>
-      <div class="ent-feature-card">
-        <div class="ent-feature-icon">
-          <svg viewBox="0 0 18 18"><path d="M4 4h10M4 8h10M4 12h7"/><circle cx="14" cy="13" r="3"/><path d="M13 13l.7.7L15 12"/></svg>
-        </div>
-        <div class="ent-feature-title">Data Processing Agreement</div>
-        <div class="ent-feature-desc">Enterprise DPA available on request. Covers GDPR, CCPA, model training opt-out, and sub-processor notifications.</div>
-      </div>
-      <div class="ent-feature-card">
-        <div class="ent-feature-icon">
           <svg viewBox="0 0 18 18"><path d="M2 9c0-3.9 3.1-7 7-7s7 3.1 7 7-3.1 7-7 7-7-3.1-7-7z"/><path d="M9 6v3l2 2"/></svg>
         </div>
         <div class="ent-feature-title">Priority Support</div>
-        <div class="ent-feature-desc">Dedicated Slack channel with your account team. Escalation path that doesn't involve a ticket queue.</div>
+        <div class="ent-feature-desc">Dedicated Slack channel with the Midly team. Escalation path that doesn't involve a ticket queue.</div>
       </div>
     </div>
   </div>
@@ -1255,10 +1238,8 @@
           <div class="ent-col-period">one flat monthly price</div>
           <ul class="ent-col-features">
             <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Everything in Team</li>
-            <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>SSO &amp; advanced security</li>
-            <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Data processing agreement</li>
-            <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Uptime SLA guarantee</li>
-            <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Dedicated account team</li>
+            <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Workspace roles &amp; signing audit trail</li>
+                                    <li><span class="ent-col-check"><svg viewBox="0 0 8 8"><path d="M1 4l2 2 4-4"/></svg></span>Dedicated Slack channel</li>
           </ul>
           <a href="#request" class="ent-col-cta ent-col-cta-gold">See Enterprise pricing</a>
           <a href="https://calendly.com/patience-midly/midly-demo" class="ent-col-cta ent-col-cta-ghost" style="margin-top:10px;">Book a demo first</a>
