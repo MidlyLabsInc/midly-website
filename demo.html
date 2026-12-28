@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Two paths, one product. Watch Midly take a vendor contract through intake and review, for a company team or for outside counsel. Sample contract, fictional companies.">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Midly.ai">
+<meta property="og:title" content="Product Demo: Midly.ai">
+<meta property="og:description" content="Two paths, one product. Watch Midly take a vendor contract through intake and review, for a company team or for outside counsel. Sample contract, fictional companies.">
+<meta property="og:image" content="https://www.midly.ai/demo/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:url" content="https://www.midly.ai/demo">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@midlyai">
+<meta name="twitter:title" content="Product Demo: Midly.ai">
+<meta name="twitter:description" content="Two paths, one product. Watch Midly take a vendor contract through intake and review, for a company team or for outside counsel. Sample contract, fictional companies.">
+<meta name="twitter:image" content="https://www.midly.ai/demo/poster.jpg">
+<!-- Canonical -->
+<link rel="canonical" href="https://www.midly.ai/demo">
+<title>Product Demo: Midly.ai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0A0A0A;
+    --surface: #111111;
+    --surface2: #181818;
+    --border: rgba(255,255,255,0.08);
+    --border-hover: rgba(255,255,255,0.16);
+    --text: #F2F0EB;
+    --text-muted: rgba(242,240,235,0.5);
+    --text-dim: rgba(242,240,235,0.3);
+    --accent: #C8F041;
+    --accent-dark: #9BBF28;
+    --accent-dim: rgba(200,240,65,0.12);
+    --accent-dim2: rgba(200,240,65,0.06);
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius: 12px;
+    --radius-sm: 8px;
+    --radius-lg: 20px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  .container { max-width: 1440px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
+
+  /* NAV */
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  .btn-ghost {
+    padding: 8px 18px;
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--font-body);
+    background: transparent;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .btn-ghost:hover { border-color: rgba(255,255,255,0.3); background: rgba(255,255,255,0.04); }
+
+  .btn-accent {
+    padding: 8px 18px;
+    background: var(--accent);
+    border: none;
+    border-radius: var(--radius-sm);
+    color: #0A0A0A;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: var(--font-body);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-accent:hover { background: #d6f554; transform: translateY(-1px); }
+
+  /* PAGE HERO */
+  .page-hero {
+    padding: 140px 0 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .page-hero-glow {
+    position: absolute;
+    top: -200px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 700px;
+    height: 500px;
+    background: radial-gradient(ellipse at center, rgba(200,240,65,0.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .page-hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 0%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 0%, transparent 100%);
+  }
+
+  .page-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border: 1px solid rgba(200,240,65,0.3);
+    border-radius: 100px;
+    background: var(--accent-dim);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .page-headline {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    max-width: 680px;
+    margin-bottom: 20px;
+  }
+
+  .page-sub {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 560px;
+    line-height: 1.65;
+    font-weight: 300;
+  }
+
+  /* CONTENT */
+  .section { padding: 64px 0; }
+
+  .section-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 0;
+  }
+
+  .content-block {
+    max-width: 680px;
+  }
+
+  .content-block p {
+    font-size: 17px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    font-weight: 300;
+    margin-bottom: 24px;
+  }
+
+  .content-block p:last-child { margin-bottom: 0; }
+
+  .content-block a { color: var(--accent); text-decoration: none; }
+  .content-block a:hover { text-decoration: underline; }
+
+  /* VALUES */
+  .values-block {
+    margin-top: 64px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 40px 48px;
+  }
+
+  .values-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-dim);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .values-text {
+    font-size: 17px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    font-weight: 300;
+    max-width: 620px;
+  }
+
+  @media (max-width: 900px) {
+    
+    .values-block { padding: 28px 24px; }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .page-eyebrow { animation: fadeUp 0.5s ease both; }
+  .page-headline { animation: fadeUp 0.5s 0.08s ease both; }
+  .page-sub { animation: fadeUp 0.5s 0.16s ease both; }
+
+  /* ── MOBILE MENU (backfilled by patch-mobile-nav.py) ── */
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  @media (max-width: 900px) {
+    /* Hide every nav-actions child except the hamburger so we don't
+       have to touch each existing button's class. */
+    
+    
+  }
+  
+  /* The footer's four columns are a fixed track list, so on a phone the last
+     one — and on some pages the last two — sat past the right edge. Nothing
+     looked broken because body has overflow-x:hidden, so instead of a stray
+     scrollbar those links were simply cut off and unreachable. !important
+     because the track list is set inline. */
+  /* Demo page */
+  .demo-hero { text-align: center; padding-top: 112px !important; padding-bottom: 32px !important; }
+  .demo-hero .page-headline { font-size: clamp(30px, 4.2vw, 48px); max-width: none; }
+  .demo-hero .page-sub { margin-left: auto; margin-right: auto; max-width: 640px; }
+  .demo-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px 96px; }
+  .demo-video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; border: 1px solid rgba(0,0,0,0.12); background: #0b0b0b; }
+  .demo-note { margin-top: 14px; font-size: 14px; line-height: 1.6; text-align: center; opacity: 0.75; }
+  .demo-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+  .demo-path { font: inherit; text-align: left; cursor: pointer; padding: 22px 26px; border-radius: 16px; border: 1px solid rgba(0,0,0,0.18); background: #fff; color: #0b0b0b; transition: background 0.2s, border-color 0.2s; }
+  .demo-path strong { display: block; font-family: var(--font-display); font-size: 22px; line-height: 1.25; }
+  .demo-path span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; }
+  .demo-path:hover { border-color: #0b0b0b; }
+  .demo-path[aria-selected="true"] { background: #C8F041; border-color: #C8F041; }
+  .demo-path:focus-visible { outline: 3px solid #0b0b0b; outline-offset: 3px; }
+  .demo-panel + .demo-panel { margin-top: 64px; }
+  .demo-panel[hidden] { display: none; }
+  .demo-js .demo-panel + .demo-panel { margin-top: 0; }
+  @media (max-width: 640px) { .demo-paths { grid-template-columns: 1fr; gap: 10px; } .demo-path { padding: 16px 18px; } }
+  .demo-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px; }
+</style>
+
+<script src="/js/consent.js"></script>
+<link rel="stylesheet" href="/css/mobile.css">
+  <link rel="stylesheet" href="/css/motion.css">
+
+<!-- JSON-LD: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.midly.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Product demo",
+      "item": "https://www.midly.ai/demo"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/css/chrome.css">
+<link rel="stylesheet" href="/css/legacy-theme.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a href="/" class="nav-logo logo-crop" aria-label="Midly home">
+      <img src="/brand/midly-ai-logo-kit/lockup-transparent-dark.svg" alt="Midly.ai" width="239" height="46">
+    </a>
+
+    <ul class="nav-menu">
+      <li><a class="nav-item" href="/features">Product</a></li>
+      <li>
+        <button class="nav-item" type="button" data-dropdown aria-expanded="false" aria-controls="menu-solutions">
+          Solutions
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="nav-dropdown" id="menu-solutions">
+          <li><a href="/attorneys"><strong>Outside counsel &amp; law practices</strong><span>Client work, from intake to invoice</span></a></li>
+          <li><a href="/fractional-gc"><strong>Fractional GCs</strong><span>More clients, without more contract hours</span></a></li>
+          <li><a href="/teams"><strong>In-house legal teams</strong><span>Bring legal in earlier and keep deals moving</span></a></li>
+          <li><a href="/enterprise"><strong>Enterprise</strong><span>For teams past ten seats</span></a></li>
+        </ul>
+      </li>
+      <li><a class="nav-item" href="/#pricing">Pricing</a></li>
+      <li>
+        <button class="nav-item" type="button" data-dropdown aria-expanded="false" aria-controls="menu-resources">
+          Resources
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="nav-dropdown" id="menu-resources">
+          <li><a href="/blog"><strong>Blog</strong><span>Contract teardowns and practice notes</span></a></li>
+          <li><a href="/red-flags"><strong>Contract red-flag checklist</strong><span>Seven clauses worth a second read</span></a></li>
+          <li><a href="/vs-ironclad"><strong>Midly vs. Ironclad</strong><span>One holds the contract, one reads it</span></a></li>
+          <li><a href="/security"><strong>Security &amp; trust</strong><span>How your contracts are handled</span></a></li>
+          <li><a href="/about"><strong>About Midly</strong><span>Built by a practicing attorney</span></a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <a class="nav-login" href="https://app.midly.ai/sign-in" data-cta="login" data-cta-location="nav">Log in</a>
+      <a class="btn btn-primary btn-sm" href="https://calendly.com/patience-midly/midly-demo" target="_blank" rel="noopener" data-cta="demo" data-cta-location="nav">Book a demo</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-panel" id="mobilePanel">
+  <div class="group">
+    <a href="/features">Product</a>
+    <a href="/#pricing">Pricing</a>
+  </div>
+  <div class="group">
+    <div class="group-label">Solutions</div>
+    <a href="/attorneys">Outside counsel &amp; law practices</a>
+    <a href="/fractional-gc">Fractional GCs</a>
+    <a href="/teams">In-house legal teams</a>
+    <a href="/enterprise">Enterprise</a>
+  </div>
+  <div class="group">
+    <div class="group-label">Resources</div>
+    <a href="/blog">Blog</a>
+    <a href="/red-flags">Contract red-flag checklist</a>
+    <a href="/vs-ironclad">Midly vs. Ironclad</a>
+    <a href="/security">Security &amp; trust</a>
+    <a href="/about">About Midly</a>
+  </div>
+  <div class="group">
+    <a href="https://app.midly.ai/sign-in" data-cta="login" data-cta-location="mobile-menu">Log in</a>
+  </div>
+  <a class="btn btn-primary" href="https://calendly.com/patience-midly/midly-demo" target="_blank" rel="noopener" data-cta="demo" data-cta-location="mobile-menu">Book a demo</a>
+</div>
+
+
+<!-- HERO -->
+<section class="page-hero demo-hero">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-grid"></div>
+  <div class="container">
+    <div class="page-eyebrow">Product demo</div>
+    <h1 class="page-headline">Two paths, one product</h1>
+    <p class="page-sub">Pick the one that matches how you work. Each demo runs under a minute and a half.</p>
+  </div>
+</section>
+
+<section class="demo-wrap" aria-label="Product demo videos">
+  <div class="demo-paths" role="tablist" aria-label="Choose a path">
+    <button class="demo-path" type="button" role="tab" id="tab-teams" aria-controls="teams" aria-selected="true"><strong>Teams</strong><span>Intake, review and escalate across your company</span></button>
+    <button class="demo-path" type="button" role="tab" id="tab-outside-counsel" aria-controls="outside-counsel" aria-selected="false" tabindex="-1"><strong>Outside counsel</strong><span>Intake, review, assess and return for each client</span></button>
+  </div>
+  <div class="demo-panel" id="teams" role="tabpanel" aria-labelledby="tab-teams">
+    <video class="demo-video" controls playsinline preload="metadata" poster="/demo/poster-teams.jpg" aria-label="Midly for teams demo with on-screen captions">
+      <source src="/demo/teams.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="/demo/teams.mp4">Download it instead.</a>
+    </video>
+    <p class="demo-note">Narrated, with captions on screen. The contract and all companies are fictional. Waiting time has been edited out.</p>
+    <div class="demo-actions">
+      <a class="btn btn-primary" href="https://app.midly.ai/sign-up?plan=team" data-cta="trial" data-cta-location="demo-teams">Start free trial</a>
+      <a class="btn btn-dark" href="https://calendly.com/patience-midly/midly-demo" target="_blank" rel="noopener" data-cta="demo" data-cta-location="demo-teams">Book a demo</a>
+    </div>
+  </div>
+  <div class="demo-panel" id="outside-counsel" role="tabpanel" aria-labelledby="tab-outside-counsel">
+    <video class="demo-video" controls playsinline preload="metadata" poster="/demo/poster-counsel.jpg" aria-label="Midly for outside counsel demo with on-screen captions">
+      <source src="/demo/outside-counsel.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="/demo/outside-counsel.mp4">Download it instead.</a>
+    </video>
+    <p class="demo-note">Narrated, with captions on screen. The contract and all companies are fictional. Waiting time has been edited out.</p>
+    <div class="demo-actions">
+      <a class="btn btn-primary" href="https://app.midly.ai/sign-up?plan=counsel" data-cta="trial" data-cta-location="demo-outside-counsel">Start free trial</a>
+      <a class="btn btn-dark" href="https://calendly.com/patience-midly/midly-demo" target="_blank" rel="noopener" data-cta="demo" data-cta-location="demo-outside-counsel">Book a demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo-crop" aria-label="Midly home"><img src="/brand/midly-ai-logo-kit/lockup-transparent-dark.svg" alt="Midly.ai" width="260" height="50" loading="lazy"></a>
+        <p>Midly does the reading. You keep the judgment.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/features">Features</a></li>
+          <li><a href="/how-it-works">How it works</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/vs-ironclad">Midly vs. Ironclad</a></li>
+          <li><a href="/vs-docusign">Midly vs. DocuSign CLM</a></li>
+          <li><a href="/red-flags">Free Red-Flag Checklist</a></li>
+          <li><a href="https://app.midly.ai/sign-in" data-cta="login" data-cta-location="footer">Log in</a></li>
+          <li><a class="accent" href="https://app.midly.ai/sign-up?plan=counsel" data-cta="trial" data-cta-location="footer">Start trial &rarr;</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/attorneys">For law practices</a></li>
+          <li><a href="/fractional-gc">For fractional GCs</a></li>
+          <li><a href="/teams">For in-house teams</a></li>
+          <li><a href="/enterprise">Enterprise</a></li>
+          <li><a href="mailto:hello@midly.ai">Contact</a></li>
+          <li><a href="https://calendly.com/patience-midly/midly-demo" target="_blank" rel="noopener" data-cta="demo" data-cta-location="footer">Book a demo</a></li>
+          <li><a href="/blog">Blog &amp; Press</a></li>
+          <li><a href="/careers">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/legal">Legal Center</a></li>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a href="/privacy">Privacy Notice</a></li>
+          <li><a href="/cookies">Cookie Policy</a></li>
+          <li><a href="/california">California Privacy</a></li>
+          <li><a href="/ip">Intellectual Property</a></li>
+          <li><a href="/modern-slavery">Modern Slavery</a></li>
+          <li><a href="/esign">E-Sign Disclosure</a></li>
+          <li><a href="/security">Security</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; 2026 Midly Labs Inc.</span>
+      <span>Atlanta, GA &middot; midly.ai</span>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+(function () {
+  var wrap = document.querySelector('.demo-wrap');
+  var tabs = [].slice.call(wrap.querySelectorAll('[role="tab"]'));
+  function pick(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      panel.hidden = !on;
+      if (!on) panel.querySelector('video').pause();
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () {
+      pick(t);
+      history.replaceState(null, '', '#' + t.getAttribute('aria-controls'));
+    });
+    t.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      pick(tabs[(i + 1) % tabs.length], true);
+    });
+  });
+  wrap.classList.add('demo-js');
+  function fromHash() {
+    pick(location.hash === '#outside-counsel' ? tabs[1] : tabs[0]);
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
+<script src="/js/motion.js" defer></script>
+<script src="/js/nav.js" defer></script>
+</body>
+</html>
