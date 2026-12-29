@@ -17,6 +17,26 @@
       "permanent": true
     },
     {
+      "source": "/vs-ironclad",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/vs-ironclad.html",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/vs-docusign",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
+      "source": "/vs-docusign.html",
+      "destination": "/features",
+      "permanent": true
+    },
+    {
       "source": "/investor",
       "destination": "/",
       "permanent": true
@@ -295,14 +315,6 @@
     {
       "source": "/red-flags",
       "destination": "/red-flags.html"
-    },
-    {
-      "source": "/vs-ironclad",
-      "destination": "/vs-ironclad.html"
-    },
-    {
-      "source": "/vs-docusign",
-      "destination": "/vs-docusign.html"
     },
     {
       "source": "/blog/teardown-datadog-renewal-window",
